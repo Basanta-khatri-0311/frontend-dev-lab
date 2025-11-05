@@ -50,3 +50,4 @@ function multiplytable(number) {
 }
 
 multiplytable(multiplyer)
+
